@@ -1,0 +1,28 @@
+   * {
+            text-transform: capitalize;
+        }
+
+        main {
+            background: url(../images/bg.jpeg) no-repeat;
+            min-height: 500px;
+            background-size: 100% 100%;
+        }
+
+        .bgrnd {
+            background: #999 url(../images/1.jpg) no-repeat;
+            background-blend-mode: color-burn;
+            background-size: 100% 100%;
+            min-height: 400px;
+            opacity: .6;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+            grid-template-columns: 1fr 1fr 1fr;
+            width: 80%;
+           min-height: 600px;
+            margin: auto;
+            gap: 5px 5px;
+        }
+       
